@@ -84,3 +84,7 @@ refactor(api): simplify user controllers
 - [Support](./SUPPORT.md)
 - [Security Policy](./SECURITY.md)
 - [Changelog](./CHANGELOG.md)
+
+## Templates
+
+GitHub loads `.github/PULL_REQUEST_TEMPLATE.md` by default when opening a pull request. `.github/PULL_REQUEST_TEMPLATE.es.md` is maintained for bilingual parity.
