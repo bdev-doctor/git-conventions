@@ -1,3 +1,9 @@
+<div align="center">
+
+[English](./README.md) | **Español**
+
+</div>
+
 # Convenciones de Git en Español
 
 Esta guía establece las convenciones estándar para el manejo de ramas, mensajes de commit y flujo de trabajo con Pull Requests, basadas en **Conventional Commits** y **Conventional Branch**.
@@ -12,14 +18,14 @@ El formato estándar utiliza **minúsculas, números y guiones** (`kebab-case`),
 <tipo>/<id-ticket-opcional>-<descripcion-corta>
 ```
 
-| Prefijo | Propósito | Ejemplo |
-| :--- | :--- | :--- |
-| **`feat/`** | Nuevas funcionalidades. | `feat/login-con-google` |
-| **`fix/`** | Corrección de errores (bugs). | `fix/error-validacion-correo` |
-| **`hotfix/`** | Corrección urgente en producción. | `hotfix/caida-pasarela-pago` |
-| **`refactor/`** | Mejoras de código sin cambiar comportamiento. | `refactor/optimizar-consultas-sql` |
-| **`docs/`** | Cambios exclusivos en documentación. | `docs/actualizar-readme` |
-| **`chore/`** | Tareas de mantenimiento, dependencias o configuración. | `chore/actualizar-dependencias` |
+| Prefijo         | Propósito                                              | Ejemplo                            |
+| :-------------- | :----------------------------------------------------- | :--------------------------------- |
+| **`feat/`**     | Nuevas funcionalidades.                                | `feat/login-con-google`            |
+| **`fix/`**      | Corrección de errores (bugs).                          | `fix/error-validacion-correo`      |
+| **`hotfix/`**   | Corrección urgente en producción.                      | `hotfix/caida-pasarela-pago`       |
+| **`refactor/`** | Mejoras de código sin cambiar comportamiento.          | `refactor/optimizar-consultas-sql` |
+| **`docs/`**     | Cambios exclusivos en documentación.                   | `docs/actualizar-readme`           |
+| **`chore/`**    | Tareas de mantenimiento, dependencias o configuración. | `chore/actualizar-dependencias`    |
 
 * **Ramas principales.** Las ramas base (`main`, `develop`, `staging`) no llevan prefijo y deben estar protegidas contra *push* directo.
 
