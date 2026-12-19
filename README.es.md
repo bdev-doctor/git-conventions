@@ -77,14 +77,13 @@ refactor(api): simplificar controladores de usuario
 * **Vinculación de tareas.** En la descripción o pie del commit/PR, usa palabras clave para cerrar issues automáticamente al hacer merge: `Cierra #45` o `Fixes #45`.
 * **Limpieza antes del merge.** Usa *Squash and merge* si la rama tiene muchos commits de prueba intermedios, o *Rebase* para mantener un historial lineal limpio.
 
-
 ## Documentación adicional
 
-- [Convenciones Extendidas de Gitmoji](./docs/GITMOJI_CONVENTIONS.es.md)
-- [Pull Requests y Coautoría](./docs/PR_AND_COAUTHORSHIP.es.md)
-- [Soporte](./SUPPORT.es.md)
-- [Política de Seguridad](./SECURITY.es.md)
-- [Registro de Cambios](./CHANGELOG.es.md)
+* [Convenciones Extendidas de Gitmoji](./docs/GITMOJI_CONVENTIONS.es.md)
+* [Pull Requests y Coautoría](./docs/PR_AND_COAUTHORSHIP.es.md)
+* [Soporte](./SUPPORT.es.md)
+* [Política de Seguridad](./SECURITY.es.md)
+* [Registro de Cambios](./CHANGELOG.es.md)
 
 ## Plantillas
 
