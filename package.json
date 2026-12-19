@@ -1,0 +1,18 @@
+{
+  "name": "git-conventions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual Git, Conventional Commits, and Gitmoji conventions.",
+  "type": "module",
+  "scripts": {
+    "lint:md": "markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "check:i18n": "node scripts/check-i18n.mjs",
+    "lint:commits": "commitlint --from HEAD~1 --to HEAD"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "markdownlint-cli2": "^0.17.1"
+  },
+  "packageManager": "pnpm@9.15.4"
+}
