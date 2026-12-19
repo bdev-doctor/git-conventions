@@ -1,3 +1,9 @@
+<div align="center">
+
+[English](./CODE_OF_CONDUCT.md) | **Español**
+
+</div>
+
 # Código de Conducta del Pacto de Colaboradores
 
 ## Nuestro Compromiso

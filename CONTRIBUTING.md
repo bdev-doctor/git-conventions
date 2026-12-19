@@ -1,3 +1,9 @@
+<div align="center">
+
+**English** | [Español](./CONTRIBUTING.es.md)
+
+</div>
+
 # Contributing Guide
 
 Thank you for your interest in contributing to this project! To keep our history clean, collaborative, and easy to maintain, please follow these guidelines before submitting your changes.
