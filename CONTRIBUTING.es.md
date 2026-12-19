@@ -20,10 +20,13 @@
 
 1. Haz un **Fork** del repositorio en GitHub.
 2. Clona tu fork en tu máquina local:
+
    ```bash
    git clone https://github.com/tu-usuario/nombre-del-repositorio.git
    ```
+
 3. Crea una rama nueva a partir de `main` (o `develop` según corresponda) siguiendo nuestra convención de nombres:
+
    ```bash
    git checkout -b feat/nombre-de-tu-funcionalidad
    ```
@@ -47,7 +50,7 @@ Usa **minúsculas, números y guiones** (`kebab-case`), sin acentos ni caractere
 | **`docs/`** | Cambios exclusivos en documentación. | `docs/actualizar-readme` |
 | **`chore/`** | Tareas de mantenimiento, dependencias o configuración. | `chore/actualizar-dependencias` |
 
-* **Ramas principales.** Las ramas base (`main`, `develop`, `staging`) no llevan prefijo y están protegidas contra *push* directo.
+- **Ramas principales.** Las ramas base (`main`, `develop`, `staging`) no llevan prefijo y están protegidas contra *push* directo.
 
 ### Mensajes de commit
 
@@ -61,13 +64,14 @@ Seguimos el estándar **Conventional Commits**:
 [pie opcional: referencias a issues o BREAKING CHANGES]
 ```
 
-* **Tipos permitidos:** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
-* **Reglas de redacción:**
-  * Escribe en **modo imperativo** (*"añadir"*, *"corregir"*, *"eliminar"*).
-  * Mantén la primera línea bajo **50–72 caracteres**, en minúscula tras los dos puntos y **sin punto final**.
-  * Para cambios que rompen compatibilidad, usa `!` antes de los dos puntos (ej. `feat!: cambiar estructura de la API`) o añade `BREAKING CHANGE:` en el pie.
+- **Tipos permitidos:** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
+- **Reglas de redacción:**
+  - Escribe en **modo imperativo** (*"añadir"*, *"corregir"*, *"eliminar"*).
+  - Mantén la primera línea bajo **50–72 caracteres**, en minúscula tras los dos puntos y **sin punto final**.
+  - Para cambios que rompen compatibilidad, usa `!` antes de los dos puntos (ej. `feat!: cambiar estructura de la API`) o añade `BREAKING CHANGE:` en el pie.
 
 **Ejemplos:**
+
 ```text
 feat(auth): añadir autenticación de dos factores
 fix(carrito): corregir cálculo de impuestos en envíos internacionales
