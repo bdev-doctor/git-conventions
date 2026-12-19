@@ -85,3 +85,7 @@ refactor(api): simplificar controladores de usuario
 - [Soporte](./SUPPORT.es.md)
 - [Política de Seguridad](./SECURITY.es.md)
 - [Registro de Cambios](./CHANGELOG.es.md)
+
+## Plantillas
+
+GitHub carga `.github/PULL_REQUEST_TEMPLATE.md` por defecto al abrir un pull request. `.github/PULL_REQUEST_TEMPLATE.es.md` se mantiene por paridad bilingüe.
