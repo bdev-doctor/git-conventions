@@ -76,3 +76,11 @@ refactor(api): simplify user controllers
 * **PR titles.** Follow the same convention as commit messages (e.g., `feat(profile): allow avatar upload`).
 * **Issue linking.** In the commit or PR description/footer, use keywords to automatically close issues upon merging: `Closes #45` or `Fixes #45`.
 * **Clean history before merging.** Use *Squash and merge* if the branch contains multiple intermediate work-in-progress commits, or *Rebase* to maintain a clean linear history.
+
+## Additional Documentation
+
+- [Extended Gitmoji Conventions](./docs/GITMOJI_CONVENTIONS.md)
+- [Pull Requests and Co-Authorship](./docs/PR_AND_COAUTHORSHIP.md)
+- [Support](./SUPPORT.md)
+- [Security Policy](./SECURITY.md)
+- [Changelog](./CHANGELOG.md)
