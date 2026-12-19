@@ -20,10 +20,13 @@ Thank you for your interest in contributing to this project! To keep our history
 
 1. **Fork** the repository on GitHub.
 2. Clone your fork to your local machine:
+
    ```bash
    git clone https://github.com/your-username/repository-name.git
    ```
+
 3. Create a new branch from `main` (or `develop`, as applicable) following our naming convention:
+
    ```bash
    git checkout -b feat/your-feature-name
    ```
@@ -47,7 +50,7 @@ Use **lowercase letters, numbers, and hyphens** (`kebab-case`), avoiding accents
 | **`docs/`** | Documentation-only changes. | `docs/update-readme` |
 | **`chore/`** | Maintenance tasks, dependencies, or configuration. | `chore/update-dependencies` |
 
-* **Main branches.** Base branches (`main`, `develop`, `staging`) do not use prefixes and are protected against direct pushes.
+- **Main branches.** Base branches (`main`, `develop`, `staging`) do not use prefixes and are protected against direct pushes.
 
 ### Commit Messages
 
@@ -61,13 +64,14 @@ We follow the **Conventional Commits** specification:
 [optional footer: issue references or BREAKING CHANGES]
 ```
 
-* **Allowed types:** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
-* **Writing rules:**
-  * Use the **imperative mood** (*"add"*, *"fix"*, *"remove"*).
-  * Keep the first line under **50–72 characters**, start with lowercase after the colon, and omit the **trailing period**.
-  * For breaking changes, add `!` before the colon (e.g., `feat!: change API response structure`) or include `BREAKING CHANGE:` in the footer.
+- **Allowed types:** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
+- **Writing rules:**
+  - Use the **imperative mood** (*"add"*, *"fix"*, *"remove"*).
+  - Keep the first line under **50–72 characters**, start with lowercase after the colon, and omit the **trailing period**.
+  - For breaking changes, add `!` before the colon (e.g., `feat!: change API response structure`) or include `BREAKING CHANGE:` in the footer.
 
 **Examples:**
+
 ```text
 feat(auth): add two-factor authentication
 fix(cart): correct tax calculation on international shipping
