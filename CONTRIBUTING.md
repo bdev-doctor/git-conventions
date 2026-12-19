@@ -8,6 +8,12 @@
 
 Thank you for your interest in contributing to this project! To keep our history clean, collaborative, and easy to maintain, please follow these guidelines before submitting your changes.
 
+## Related Guides
+
+- [Extended Gitmoji Conventions](./docs/GITMOJI_CONVENTIONS.md)
+- [Pull Requests and Co-Authorship](./docs/PR_AND_COAUTHORSHIP.md)
+- [Support](./SUPPORT.md)
+  
 ---
 
 ## 1. Getting Started

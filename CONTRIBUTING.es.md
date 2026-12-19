@@ -8,6 +8,12 @@
 
 ¡Gracias por tu interés en contribuir a este proyecto! Para mantener un historial limpio, colaborativo y fácil de mantener, por favor sigue estas normas antes de enviar tus cambios.
 
+## Guías relacionadas
+
+- [Convenciones Extendidas de Gitmoji](./docs/GITMOJI_CONVENTIONS.es.md)
+- [Pull Requests y Coautoría](./docs/PR_AND_COAUTHORSHIP.es.md)
+- [Soporte](./SUPPORT.es.md)
+  
 ---
 
 ## 1. Cómo empezar
