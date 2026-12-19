@@ -79,11 +79,11 @@ refactor(api): simplify user controllers
 
 ## Additional Documentation
 
-- [Extended Gitmoji Conventions](./docs/GITMOJI_CONVENTIONS.md)
-- [Pull Requests and Co-Authorship](./docs/PR_AND_COAUTHORSHIP.md)
-- [Support](./SUPPORT.md)
-- [Security Policy](./SECURITY.md)
-- [Changelog](./CHANGELOG.md)
+* [Extended Gitmoji Conventions](./docs/GITMOJI_CONVENTIONS.md)
+* [Pull Requests and Co-Authorship](./docs/PR_AND_COAUTHORSHIP.md)
+* [Support](./SUPPORT.md)
+* [Security Policy](./SECURITY.md)
+* [Changelog](./CHANGELOG.md)
 
 ## Templates
 
