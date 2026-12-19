@@ -1,3 +1,9 @@
+<div align="center">
+
+**English** | [Español](./README.es.md)
+
+</div>
+
 # Git Conventions
 
 This guide establishes standard conventions for branch naming, commit messages, and Pull Request workflows, based on **Conventional Commits** and **Conventional Branch**.
