@@ -122,7 +122,7 @@ pública dentro de la comunidad.
 
 Este Código de Conducta está adaptado del [Contributor Covenant][homepage],
 versión 2.1, disponible en
-[https://www.contributor-covenant.org/version/2/1/code_of_conduct.es.html][v2.1].
+[https://www.contributor-covenant.org/version/2/1/code_of_conduct/][v2.1].
 
 [homepage]: https://www.contributor-covenant.org
-[v2.1]: https://www.contributor-covenant.org/version/2/1/code_of_conduct.es.html
+[v2.1]: https://www.contributor-covenant.org/version/2/1/code_of_conduct/
